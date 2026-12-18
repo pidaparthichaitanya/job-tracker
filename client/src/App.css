@@ -1,0 +1,9 @@
+body { display: block; margin: 0; }
+.container { max-width: 900px; margin: 30px auto; font-family: Arial, sans-serif; padding: 0 16px; }
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+.form button { grid-column: span 2; padding: 10px; background: #2e7d32; color: white; border: none; cursor: pointer; }
+input, select { padding: 8px; }
+.filter { margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+.error { color: #c62828; background: #ffebee; padding: 8px; }
