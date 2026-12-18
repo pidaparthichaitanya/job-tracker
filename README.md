@@ -66,11 +66,11 @@ Flow: the React form sends a request with fetch, the Express route handles it, M
 | DELETE | /api/jobs/:id | Delete an application |
 
 ## Screenshots
-![Application list](screenshots/list.png)
+![Application list](Screenshots/list.png)
 
-![Validation error](screenshots/validation.png)
+![Validation error](Screenshots/validation.png)
 
-![Filter by status](screenshots/filter.png)
+![Filter by status](Screenshots/filter.png)
 
 ## AI Development Experience (Code0)
 I used the Code0 VS Code extension during development. Tasks where I used it:
